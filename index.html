@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My SECOND project</title>
+</head>
+<body>
+    <h1> Job Application Form</h1>
+    <hr>
+    <h3> personal details:</h3>
+    <label> Name</label>
+    <input type="text" name="Name" id="101"><br><br>
+    <label> Email</label>
+    <input type="text" name="email" id="102"><br><br>
+
+    <label >Phone no</label>
+    <input type="tel" name="mobile" id="103"><br><br>
+
+    <label>Gender</label><br><br>
+    <input type="radio" name="Gender" id="Male">
+    <label for="Male">Male</label><br><br>
+
+    <input type="radio" name="Gender" id="Female">
+    <label for="Female">Female</label><br><br>
+
+    <input type="radio" name="Gender" id="Others">
+    <label for="Others">Others</label><br><br>
+    <small> Select your gender</small><br>
+
+    <h3> Job details</h3>
+    <label for="Position"> Position Applied</label>
+    <select id="position"name="position">
+    <option value="">select position</option>
+    <option>softwar developer</option>
+    <option>Data analyst</option>
+    <option>Data Scientist</option>
+    <option>Software Developer</option>
+    <option> Web developer</option>
+    <option>Data Engineer</option>
+</select><br><br>
+
+<label for="Experiences">Years of Experiences</label>
+<input type="number" name="Experiences" min="0" max="50"> <br><br>
+
+
+<label> Skills:</label><br>
+<input type="checkbox" id="HTML" name="skills" value="HTML">
+<label for="HTML">HTML</label><br>
+<input type="checkbox" id="CSS" name="skills" value="CSS">
+<label for="CSS">CSS</label><br>
+<input type="checkbox" id="JAVA SCRIPT" name="skills" value="JAVA SCRIPT">
+<label for="JAVA SCRIPT">JAVA SCRIPT</label><br>
+
+<input type="checkbox" id="PYTHON" name="skills" value="PYTHON">
+<label for="PYTHON">PYTHON</label><br>
+
+<h3> Documents</h3>
+<label for="Resume">Upload Resume</label>
+<input type="file" name="Resume" id="Resume"><br><br>
+<input type="checkbox" id="confirm"> 
+<label for="confirm">I confirm that all the above information provided is correct </label><br><br>
+</body>
+</html>
